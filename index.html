@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <h1>🛒 Mini Shop</h1>
+  <div class="cart-icon" id="cartToggle">
+    🧺 <span id="cartCount">0</span>
+  </div>
+</header>
+
+<section class="search-box">
+  <input type="text" id="searchInput" placeholder="Mahsulot qidirish...">
+</section>
+
+<main class="products" id="productList"></main>
+
+<aside class="cart-panel" id="cartPanel">
+  <h2>Savatcha</h2>
+  <ul id="cartItems"></ul>
+  <div class="cart-footer">
+    <strong>Jami: $<span id="totalPrice">0</span></strong>
+    <button id="clearCart">Tozalash</button>
+  </div>
+</aside>
+
+<script src="app.js"></script>
+</body>
+</html>
